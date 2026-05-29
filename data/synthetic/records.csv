@@ -1,0 +1,17 @@
+record_id,address,city,postal_code_prefix,property_class,lot_area_sqft,building_area_sqft,year_built,bedrooms,bathrooms,condition,sale_price_cad,sale_date,sale_type
+SUBJECT-001,1234 109 St NW,Edmonton,T6G,residential,5500,2100,1998,3,2.5,good,,,
+COMP-001,1250 109 St NW,Edmonton,T6G,residential,5600,2050,2000,3,2.5,good,520000,2025-09-15,arms_length
+COMP-002,1410 110 St NW,Edmonton,T6G,residential,5400,2200,1996,3,3,good,545000,2025-11-02,arms_length
+COMP-003,2202 105 Ave NW,Edmonton,T6G,residential,5200,1950,1995,3,2,fair,475000,2026-02-18,arms_length
+COMP-004,3015 112 St NW,Edmonton,T6G,residential,5750,2250,2002,4,3,good,565000,2025-12-09,arms_length
+COMP-005,1620 110 St NW,Edmonton,T6G,residential,5300,2100,1998,3,2.5,excellent,590000,2026-01-22,arms_length
+COMP-006,4720 80 St NW,Edmonton,T6K,residential,6000,2150,1999,3,2.5,good,480000,2025-08-30,arms_length
+COMP-007,800 50 Ave SW,Calgary,T2S,residential,5500,2100,1998,3,2.5,good,640000,2025-10-12,arms_length
+COMP-008,12 112 St NW,Edmonton,T6G,residential,4900,1800,1990,2,1.5,fair,420000,2025-07-04,arms_length
+COMP-009,1330 110 St NW,Edmonton,T6G,residential,5550,2080,1999,3,2.5,good,360000,2025-12-22,foreclosure
+COMP-010,1480 109 St NW,Edmonton,T6G,residential,5600,2120,2001,3,2.5,good,440000,2025-11-18,non_arms_length
+COMP-011,1700 109 St NW,Edmonton,T6G,residential,5650,2150,2000,3,2.5,good,535000,2024-04-01,arms_length
+COMP-012,2400 109 St NW,Edmonton,T6G,commercial,5500,2200,1998,,,fair,800000,2025-09-30,arms_length
+COMP-013,1290 109 St NW,Edmonton,T6G,residential,5800,2400,1999,4,3,good,580000,2025-10-22,arms_length
+COMP-014,1855 107 St NW,Edmonton,T6G,residential,5500,2100,2001,3,2.5,fair,495000,2026-03-04,arms_length
+COMP-015,2100 110 St NW,Edmonton,T6G,residential,5450,2050,1995,3,2,good,505000,2025-11-29,arms_length

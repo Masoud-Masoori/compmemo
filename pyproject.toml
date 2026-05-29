@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools==75.6.0", "wheel==0.45.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "compmemo"
+version = "0.1.0"
+description = "AI agent that ranks comparable real estate properties to support a valuation estimate — and explains its reasoning in a Comp Memo with citations."
+readme = "README.md"
+license = { text = "BSD-3-Clause" }
+authors = [{ name = "Masoud Masoori", email = "masoud.masoori@mas-ai.co" }]
+requires-python = ">=3.11,<3.13"
+
+# Pinned exact per operator's PyPI safety policy (D:/Claude-Coworker/OPERATOR-PROFILE.md)
+dependencies = [
+    "pydantic==2.10.4",
+    "typer==0.15.1",
+    "rich==13.9.4",
+    "anthropic==0.40.0",
+    "httpx==0.28.1",
+    "pandas==2.2.3",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==8.3.4",
+    "pytest-cov==6.0.0",
+    "ruff==0.8.4",
+    "pip-audit==2.7.3",
+]
+api = [
+    "fastapi==0.115.5",
+    "uvicorn==0.32.1",
+]
+
+[project.scripts]
+compmemo = "compmemo.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v --tb=short"

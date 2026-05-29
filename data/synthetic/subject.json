@@ -1,0 +1,16 @@
+{
+  "record_id": "SUBJECT-001",
+  "address": "1234 109 St NW",
+  "city": "Edmonton",
+  "postal_code_prefix": "T6G",
+  "property_class": "residential",
+  "lot_area_sqft": 5500,
+  "building_area_sqft": 2100,
+  "year_built": 1998,
+  "bedrooms": 3,
+  "bathrooms": 2.5,
+  "condition": "good",
+  "sale_price_cad": null,
+  "sale_date": null,
+  "sale_type": "unknown"
+}
